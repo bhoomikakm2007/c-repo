@@ -1,0 +1,15 @@
+#include <iostream>
+using namespace std;
+const int MAX=3;
+int main() {
+    int var[MAX]={10,20,30};
+    int *ptr;
+    //let us have array address on pointer
+    ptr=&var[MAX];
+    for(int i=0;i<MAX;i++) {
+        cout<<"address of the var["<<i<<"]"<<ptr<<endl;
+        cout<<"value of the var["<<i<<"]"<<*ptr<<endl;
+        ptr++;
+    }
+    return 0;
+}
